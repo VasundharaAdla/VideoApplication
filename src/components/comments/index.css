@@ -1,0 +1,12 @@
+.class-item{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+    border: black solid 2px;
+    padding: 10px;
+}
+.comments-list{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
